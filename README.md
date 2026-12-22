@@ -2,25 +2,78 @@
 
 **IT Specialist | Software Developer**
 
-I build web and mobile apps with Python and Flutter. I also work with networks and servers, and I’m interested in how Python can help automate everyday IT tasks.
+I'm an Information Systems and Technologies graduate from Mehmet Akif Ersoy University, with experience in IT operations, network infrastructure, enterprise applications, and end-user support.
 
-- 🌱 Currently learning routing and switching through hands-on Cisco Packet Tracer labs
-- 🛠️ I’ve built tools for tracking attendance, employee shuttle trips and municipal service requests
-- 📍 Based in Istanbul, Türkiye
+Alongside my IT work, I develop web and mobile applications using Python, Flutter, and SQL. I enjoy turning everyday operational needs into practical software solutions.
 
-## 💻 Tech I use
+- 🎓 BSc in Information Systems and Technologies
+- 💼 IT experience in hospitality and public sector environments
+- 💻 Interested in software development, automation, and system integration
+- 📍 Istanbul, Türkiye
+- 📫 yusufcinar011@gmail.com
 
-- **Development** · Python, Dart, Flutter, Flask, OpenCV, Git
-- **Data** · SQL, MySQL, SQLite, Firebase
-- **Systems** · Windows, Active Directory, VMware, Hyper-V, Zabbix
-- **Networking** · FortiGate, UniFi, HP/Aruba switches, Cisco Packet Tracer
+## 🛠️ Technical Skills
 
-## 🚀 Explore my work
+### Software Development
 
-- [**Cisco Networking Labs**](https://github.com/yusufcinaar/Cisco-Networking-Labs) — See how I set up DHCP across two subnets and connected separate VLANs through a single router port.
-- [**Face Recognition Attendance System**](https://github.com/yusufcinaar/FACE-ID-ILE-YOKLAMA-SISTEMI) — A Python desktop app that recognizes registered students and logs attendance in SQLite.
+- **Languages:** Python, Dart, JavaScript, SQL, HTML, CSS
+- **Frameworks & Libraries:** Flutter, Flask, OpenCV
+- **Databases & Platforms:** MySQL, SQLite, Microsoft SQL Server, Firebase
 
-## 🤝 Connect with me
+### IT Operations
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusufcinar1/)
+- **Networking:** TCP/IP, VLANs, DHCP, Wi-Fi troubleshooting
+- **Infrastructure:** FortiGate, UniFi, HP/Aruba switches
+- **Systems & Applications:** Windows, Opera PMS, IP cameras, and NVR systems
+- **Support:** Hardware troubleshooting, software installation, and end-user support
+
+## 🚀 Selected Projects
+
+### Face Recognition Attendance System
+
+An attendance application built with Python, OpenCV, face_recognition, and SQLite.
+
+- Identifies registered students through a camera
+- Records attendance with timestamps
+- Provides a desktop interface for reviewing attendance history
+
+### Personnel Shuttle Tracking Application
+
+A web application developed during my internship at TOKİ to track personnel shuttle usage.
+
+- Records shuttle entry and exit times
+- Stores usage data in MySQL
+- Supports reporting and operational follow-up
+
+### Municipal Complaint Application
+
+A mobile application built with Flutter and Firebase.
+
+- Allows users to submit complaints
+- Enables users to track complaint status
+- Uses Firebase for data storage and updates
+
+## 💼 Experience
+
+### IT Specialist — The Green Park Hotels & Resorts
+
+- Provided IT support across seven hotel locations
+- Troubleshot network, Wi-Fi, hardware, and application issues
+- Supported Opera PMS, camera systems, and digital signage
+- Assisted with device inventory and Windows upgrade planning
+
+### IT Intern — TOKİ
+
+- Completed a 75-workday workplace training program
+- Supported hardware installation and troubleshooting
+- Developed a personnel shuttle tracking web application
+- Contributed to website updates and SQL-related tasks
+
+## 📚 Academic Background
+
+Object-Oriented Programming · Data Structures & Algorithms · Database Management Systems · Computer Networks · Information Security · Digital Image Analysis · Mobile Programming
+
+## 🤝 Connect with Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yusufcinaar)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:yusufcinar011@gmail.com)
