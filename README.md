@@ -1,79 +1,30 @@
-# Hi, I'm Yusuf Çınar 👋
+# Yusuf Çınar
 
-**IT Specialist | Software Developer**
+**Software Development & IT Infrastructure**
 
-I'm an Information Systems and Technologies graduate from Mehmet Akif Ersoy University, with experience in IT operations, network infrastructure, enterprise applications, and end-user support.
+I build web and mobile applications and support the networks and systems people use at work. I’m especially interested in using Python to automate routine IT tasks.
 
-Alongside my IT work, I develop web and mobile applications using Python, Flutter, and SQL. I enjoy turning everyday operational needs into practical software solutions.
+Istanbul, Türkiye · [Email me](mailto:yusufcinar011@gmail.com)
 
-- 🎓 BSc in Information Systems and Technologies
-- 💼 IT experience in hospitality and public sector environments
-- 💻 Interested in software development, automation, and system integration
-- 📍 Istanbul, Türkiye
-- 📫 yusufcinar011@gmail.com
+## Software development
 
-## 🛠️ Technical Skills
+- **[Face recognition attendance system](https://github.com/yusufcinaar/FACE-ID-ILE-YOKLAMA-SISTEMI)** — Built a Python desktop app with OpenCV and SQLite to record attendance and review time-stamped entries.
+- **Personnel shuttle tracking** — Developed a web app during my internship at TOKİ to log employee shuttle trips and generate reports from MySQL records.
+- **Municipal service requests** — Built a Flutter app that lets residents submit complaints and track their status through Firebase.
 
-### Software Development
+## IT infrastructure & networking
 
-- **Languages:** Python, Dart, JavaScript, SQL, HTML, CSS
-- **Frameworks & Libraries:** Flutter, Flask, OpenCV
-- **Databases & Platforms:** MySQL, SQLite, Microsoft SQL Server, Firebase
+At The Green Park Hotels & Resorts, I supported IT operations across seven hotel locations. I troubleshot Wi-Fi and network connectivity, supported Windows workstations and Opera PMS, and maintained IP camera and digital signage systems.
 
-### IT Operations
+My infrastructure experience includes FortiGate, UniFi and HP/Aruba switches.
 
-- **Networking:** TCP/IP, VLANs, DHCP, Wi-Fi troubleshooting
-- **Infrastructure:** FortiGate, UniFi, HP/Aruba switches
-- **Systems & Applications:** Windows, Opera PMS, IP cameras, and NVR systems
-- **Support:** Hardware troubleshooting, software installation, and end-user support
+### [Cisco Packet Tracer labs](https://github.com/yusufcinaar/Cisco-Networking-Labs)
 
-## 🚀 Selected Projects
+| Lab | What I tested |
+| --- | --- |
+| [DHCP](https://github.com/yusufcinaar/Cisco-Networking-Labs/blob/main/LAB-1-DHCP.pkt) | Configured two DHCP pools, checked address leases and verified connectivity between subnets. |
+| [Inter-VLAN routing](https://github.com/yusufcinaar/Cisco-Networking-Labs/blob/main/LAB-2-InterVLAN.pkt) | Verified that two VLANs isolated traffic, then enabled communication through router subinterfaces on a single 802.1Q trunk. |
 
-### Face Recognition Attendance System
+## Education
 
-An attendance application built with Python, OpenCV, face_recognition, and SQLite.
-
-- Identifies registered students through a camera
-- Records attendance with timestamps
-- Provides a desktop interface for reviewing attendance history
-
-### Personnel Shuttle Tracking Application
-
-A web application developed during my internship at TOKİ to track personnel shuttle usage.
-
-- Records shuttle entry and exit times
-- Stores usage data in MySQL
-- Supports reporting and operational follow-up
-
-### Municipal Complaint Application
-
-A mobile application built with Flutter and Firebase.
-
-- Allows users to submit complaints
-- Enables users to track complaint status
-- Uses Firebase for data storage and updates
-
-## 💼 Experience
-
-### IT Specialist — The Green Park Hotels & Resorts
-
-- Provided IT support across seven hotel locations
-- Troubleshot network, Wi-Fi, hardware, and application issues
-- Supported Opera PMS, camera systems, and digital signage
-- Assisted with device inventory and Windows upgrade planning
-
-### IT Intern — TOKİ
-
-- Completed a 75-workday workplace training program
-- Supported hardware installation and troubleshooting
-- Developed a personnel shuttle tracking web application
-- Contributed to website updates and SQL-related tasks
-
-## 📚 Academic Background
-
-Object-Oriented Programming · Data Structures & Algorithms · Database Management Systems · Computer Networks · Information Security · Digital Image Analysis · Mobile Programming
-
-## 🤝 Connect with Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yusufcinaar)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:yusufcinar011@gmail.com)
+BSc in Information Systems and Technologies · Mehmet Akif Ersoy University
