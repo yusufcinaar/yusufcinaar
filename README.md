@@ -1,61 +1,79 @@
-# Yusuf Çınar
+# Hi, I'm Yusuf Çınar 👋
 
-**Software Development & IT Infrastructure**  
-Istanbul, Türkiye · [LinkedIn](https://www.linkedin.com/in/yusufcinar1/) · [Email](mailto:yusufcinar011@gmail.com)
+**IT Specialist | Software Developer**
 
-I build web, mobile and desktop applications and troubleshoot the systems people use at work. My experience spans software development for internal reporting, on-site and remote IT support across seven hotels, and monitoring servers and network devices.
+I'm an Information Systems and Technologies graduate with experience in IT operations, network infrastructure, enterprise applications, and end-user support.
 
-## Software development
+Alongside my IT work, I develop web and mobile applications using Python, Flutter, and SQL. I enjoy turning everyday operational needs into practical software solutions.
 
-| Project | What I built |
-| --- | --- |
-| Personnel shuttle tracking | A Python web application for recording employee shuttle trips. I used MySQL queries to check entry and exit records and prepare usage reports. |
-| [Attendance tracking](https://github.com/yusufcinaar/FACE-ID-ILE-YOKLAMA-SISTEMI) | A desktop application that uses Python and OpenCV to recognize registered students, store attendance timestamps in SQLite and display attendance history. |
-| Municipal service requests | A Flutter application that lets residents submit complaints and track their status. Firebase stores requests and status updates. |
+- 🎓 BSc in Information Systems and Technologies
+- 💼 IT experience in hospitality and public sector environments
+- 💻 Interested in software development, automation, and system integration
+- 📍 Istanbul, Türkiye
+- 📫 yusufcinar011@gmail.com
 
-I work with Python, Flask, Dart, Flutter, JavaScript, HTML, CSS and SQL. My database experience includes MySQL, SQLite and Microsoft SQL Server.
+## 🛠️ Technical Skills
 
-## IT infrastructure & operations
+### Software Development
 
-### IT Specialist · Hospitality
-*September 2025 – October 2026*
+- **Languages:** Python, Dart, JavaScript, SQL, HTML, CSS
+- **Frameworks & Libraries:** Flutter, Flask, OpenCV
+- **Databases & Platforms:** MySQL, SQLite, Microsoft SQL Server, Firebase
 
-I provided on-site and remote technical support across seven hotels. My responsibilities included setting up workstations, managing account access and investigating service interruptions.
+### IT Operations
 
-- **Identity and access** — Created Active Directory accounts, reset passwords, assigned access permissions and joined Windows 10 and 11 workstations to the domain.
-- **Server monitoring** — Monitored servers and network devices in Zabbix, investigated alerts and checked availability, service status, disk space and resource usage on physical and virtual servers.
-- **Network troubleshooting** — Diagnosed wired and wireless connectivity problems by checking IP settings, DHCP leases and DNS resolution. I also helped isolate faults involving switches and access points.
-- **Hotel operations** — Investigated Opera PMS and Micros Simphony issues, coordinated with support vendors and helped staff resolve problems with point-of-sale devices and IP phones.
-- **Workstations and peripherals** — Prepared computers for new users, installed software and resolved Microsoft 365, Outlook and printer issues. I also supported IP cameras, network video recorders and digital signage.
-- **IT planning** — Helped maintain device inventories and plan Windows upgrades.
+- **Networking:** TCP/IP, VLANs, DHCP, Wi-Fi troubleshooting
+- **Infrastructure:** FortiGate, UniFi, HP/Aruba switches
+- **Systems & Applications:** Windows, Opera PMS, IP cameras, and NVR systems
+- **Support:** Hardware troubleshooting, software installation, and end-user support
 
-### Junior IT Specialist · Public sector internship
-*February – May 2025*
+## 🚀 Selected Projects
 
-- Set up computers and handled hardware, software, printer and account access requests. I logged technical issues and tracked them through resolution.
-- Assisted with switch and router troubleshooting and investigated connectivity issues.
-- Worked on the shuttle tracking application, checked records with SQL and supported website updates.
+### Face Recognition Attendance System
 
-### Systems and tools
+An attendance application built with Python, OpenCV, face_recognition, and SQLite.
 
-| Area | Hands-on experience |
-| --- | --- |
-| Network infrastructure | TCP/IP, LAN, Wi-Fi, VLANs, DHCP, DNS, FortiGate, UniFi and HP/Aruba switches |
-| Operating systems | Windows 10 and 11, with foundational knowledge of Windows Server and Linux |
-| Virtualization and monitoring | VMware, Hyper-V and Zabbix |
-| Support and documentation | Remote Desktop, ticket tracking, technical documentation and vendor coordination |
+- Identifies registered students through a camera
+- Records attendance with timestamps
+- Provides a desktop interface for reviewing attendance history
 
-## [Cisco Packet Tracer labs](https://github.com/yusufcinaar/Cisco-Networking-Labs)
+### Personnel Shuttle Tracking Application
 
-I use small simulated networks to test how configuration changes affect connectivity.
+A web application developed during my internship to track personnel shuttle usage.
 
-- **[DHCP across two subnets](https://github.com/yusufcinaar/Cisco-Networking-Labs/blob/main/LAB-1-DHCP.pkt)** — I configured two address pools, reserved addresses for static use and checked the leases with `show ip dhcp binding`. I then verified that hosts on different subnets could reach each other.
-- **[Inter-VLAN routing](https://github.com/yusufcinaar/Cisco-Networking-Labs/blob/main/LAB-2-InterVLAN.pkt)** — I split four PCs between VLANs 10 and 20 and confirmed that traffic stayed within each VLAN. After assigning separate subnets and configuring router subinterfaces on an 802.1Q trunk, I verified connectivity between the VLANs.
+- Records shuttle entry and exit times
+- Stores usage data in MySQL
+- Supports reporting and operational follow-up
 
-## Education and training
+### Municipal Complaint Application
 
-**BSc in Information Systems and Technologies** · 2021–2025  
-Coursework included object-oriented programming, data structures and algorithms, databases, computer networks, information security, digital image analysis and mobile programming.
+A mobile application built with Flutter and Firebase.
 
-**Certificates** · Software development program and software internship program (2025)  
-**Languages** · English (B1) and German (A1)
+- Allows users to submit complaints
+- Enables users to track complaint status
+- Uses Firebase for data storage and updates
+
+## 💼 Experience
+
+### IT Specialist
+
+- Provided IT support across seven hotel locations
+- Troubleshot network, Wi-Fi, hardware, and application issues
+- Supported Opera PMS, camera systems, and digital signage
+- Assisted with device inventory and Windows upgrade planning
+
+### IT Intern
+
+- Completed a 75-workday workplace training program
+- Supported hardware installation and troubleshooting
+- Developed a personnel shuttle tracking web application
+- Contributed to website updates and SQL-related tasks
+
+## 📚 Academic Background
+
+Object-Oriented Programming · Data Structures & Algorithms · Database Management Systems · Computer Networks · Information Security · Digital Image Analysis · Mobile Programming
+
+## 🤝 Connect with Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yusufcinaar)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:yusufcinar011@gmail.com)
